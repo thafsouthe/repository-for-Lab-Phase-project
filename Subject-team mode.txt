@@ -4,7 +4,7 @@ Hello Safa,
 
 As requested for the checkpoint, I have created my draft repository for the Lab Phase project.
 
-Repository link: [https://github.com/YourUsername/project-name]
+Repository link: https://github.com/thafsouthe/repository-for-Lab-Phase-project.git
 
 I choose E-Commerce Website and I will continue working on this project as a solo contributor.
 
